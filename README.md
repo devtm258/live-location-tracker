@@ -129,4 +129,4 @@ GitHub: https://github.com/devtm258
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
+
